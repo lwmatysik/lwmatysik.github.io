@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lwmatysik.github.io/cohort-eql/sitemap.xml

@@ -1,5 +1,7 @@
 # lwmatysik.github.io
 
-The top of https://lwmatysik.github.io/: a robots.txt for search engines and a page that points to
-[Cohort](https://lwmatysik.github.io/cohort-eql/), whose site is built from
-[its own repository](https://github.com/lwmatysik/cohort-eql).
+The page at https://lwmatysik.github.io/: a list of projects, plus robots.txt and a sitemap for search
+engines. Each project's own site is built from its own repository, such as
+[cohort-eql](https://github.com/lwmatysik/cohort-eql).
+
+Adding a project: copy an `<article>` in `index.html`. If its site has a sitemap, add that to `robots.txt`.
